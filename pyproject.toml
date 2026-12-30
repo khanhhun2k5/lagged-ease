@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lagged-ease"
+version = "1.0.0"
+description = "Causal ordering of heavy-tailed time series from their extremes"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [{ name = "Khánh Hưởng" }]
+keywords = ["causal discovery", "extreme value theory", "time series", "heavy tails"]
+dependencies = ["numpy>=2.0", "scipy>=1.13"]
+
+[project.optional-dependencies]
+experiments = ["pandas>=2.2", "matplotlib>=3.9"]
+dev = ["pandas>=2.2", "pytest>=8", "ruff>=0.8"]
+
+[project.urls]
+Repository = "https://github.com/khanhhun2k5/lagged-ease"
+Issues = "https://github.com/khanhhun2k5/lagged-ease/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+addopts = "-p no:cacheprovider"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.ruff.lint.per-file-ignores]
+"experiments/*.py" = ["E402"]
+"tests/test_published_results.py" = ["E402"]

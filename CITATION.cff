@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "lagged-ease: causal ordering of heavy-tailed time series from their extremes"
+type: software
+authors:
+  - given-names: "Khánh Hưởng"
+    alias: khanhhun2k5
+version: 1.0.0
+date-released: "2026-12-31"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/khanhhun2k5/lagged-ease"
+references:
+  - type: article
+    title: "Causal discovery in heavy-tailed models"
+    authors:
+      - family-names: "Gnecco"
+        given-names: "Nicola"
+      - family-names: "Meinshausen"
+        given-names: "Nicolai"
+      - family-names: "Peters"
+        given-names: "Jonas"
+      - family-names: "Engelke"
+        given-names: "Sebastian"
+    journal: "The Annals of Statistics"
+    volume: 49
+    issue: 3
+    start: 1755
+    end: 1778
+    year: 2021
+    doi: 10.1214/20-AOS2021
